@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoParts</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./HomePage.css">
+
+    <!-- SwiperJS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teachers:ital,wght@0,400..800;1,400..800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <!-- Small Screen Navbar -->
+        <div class="sm-navbar">
+
+            <a href="./HomePage.html"><img src="./assets/Navbar_Logo.svg" alt="Navbar_Logo"></a>
+
+            <div id="hamburger-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-list"
+                    viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+                </svg>
+            </div>
+
+            <div id="sm-nav-list-hide-block" class="hide"></div>
+
+            <ul id="sm-nav-list" class="hide">
+                <li class="sm-navlinks"><a href="#product-we-supply" class="sm-link-text">Product We Supply</a></li>
+                <li class="sm-navlinks"><a href="#how-can-we-help" class="sm-link-text">How Can We Help</a></li>
+                <li class="sm-navlinks"><a href="#about-us" class="sm-link-text">About Us</a></li>
+                <li class="sm-navlinks"><a href="#members-access" class="sm-link-btn">Members Access</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Larger Screen Navbar -->
+        <div class="lg-navbar">
+
+            <a href="./HomePage.html"><img src="./assets/Navbar_Logo.svg" alt="Navbar_Logo"></a>
+
+            <ul id="nav-list">
+                <li class="navlinks"><a href="#product-we-supply" class="link-text">Product We Supply</a></li>
+                <li class="navlinks"><a href="#how-can-we-help" class="link-text">How Can We Help</a></li>
+                <li class="navlinks"><a href="#about-us" class="link-text">About Us</a></li>
+                <li class="navlinks"><a href="#members-access" class="link-btn">Members Access</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+
+    <!-- Hero -->
+
+    <Section class="hero">
+
+       
+
+        <div class="swiper mySwiper">
+
+             <div class="hero-content">
+            <h2 class="hero-heading">How Can We Help</h2>
+            <p class="hero-desc">Lörem ipsum mytogram dende bende. Renat minnespinne tetralogi. Suprabiliga oktig
+                japöskade bivirad plus fimin. Egodire tranera.
+                <br>
+                Syngar homopisk om sagen pögyv.
+            </p>
+            <button class="hero-btn">Know More</button>
+        </div>
+            
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <img src="./assets/Hero_car.svg" alt="Hero_car.svg">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./assets/Hero_car.svg" alt="Hero_car.svg">
+                </div>
+                <div class="swiper-slide">
+                    <img src="./assets/Hero_car.svg" alt="Hero_car.svg">
+                </div>
+
+            </div>
+
+            <div class="swiper-pagination"></div>
+        </div>
+
+    </Section>
+
+    <!-- Scripts -->
+    <script src="./HomePage.js"></script>
+
+    <!-- SwiperJS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            spaceBetween: 0,
+            loop: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+
+</body>
+
+</html>
